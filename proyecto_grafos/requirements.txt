@@ -1,0 +1,7 @@
+# Interfaz web: formularios, selectores, tabla de conexiones y resultado de Dijkstra
+streamlit==1.68.0
+# Leer la consulta con JOIN de SQLite y convertirla en tabla (solo en db_handler.py)
+pandas==3.0.5
+# Revisar que el código cumpla el estándar de estilo PEP 8
+flake8==7.5.0
+# Nota: sqlite3 y heapq vienen incluidos con Python, no se instalan con pip
